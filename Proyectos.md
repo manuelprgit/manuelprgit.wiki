@@ -1,1 +1,0 @@
-Esta es la seccion de los proyectos
